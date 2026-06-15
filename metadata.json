@@ -1,0 +1,72 @@
+{
+  "siteId": "pilates-core-training",
+  "generatedAt": "2026-06-05T17:11:58.870974",
+  "categories": [
+    "beginner-pilates-core-training",
+    "advanced-pilates-core-training",
+    "tips-pilates-core-training",
+    "history-pilates-core-training",
+    "trending-pilates-core-training",
+    "tutorials-pilates-core-training"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-pilates-core-training",
+      "category_name": "Beginner Pilates Core Training"
+    },
+    {
+      "category_slug": "advanced-pilates-core-training",
+      "category_name": "Advanced Pilates Core Training"
+    },
+    {
+      "category_slug": "tips-pilates-core-training",
+      "category_name": "Pilates Core Training Tips"
+    },
+    {
+      "category_slug": "history-pilates-core-training",
+      "category_name": "Pilates Core Training History"
+    },
+    {
+      "category_slug": "trending-pilates-core-training",
+      "category_name": "Trending Pilates Core Training"
+    },
+    {
+      "category_slug": "tutorials-pilates-core-training",
+      "category_name": "Pilates Core Training Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "pilates-core-training",
+    "color_scheme": {
+      "name": "Sunset Rose",
+      "primary": "#be123c",
+      "secondary": "#fb7185",
+      "accent": "#fda4af",
+      "background": "#fff1f2",
+      "text": "#881337",
+      "light": "#ffe4e6"
+    },
+    "font": {
+      "name": "Playfair Display",
+      "family": "'Playfair Display', serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@400;600&display=swap');"
+    },
+    "layout": "centered-wide",
+    "border_radius": "4px",
+    "box_shadow": "0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06)",
+    "article_card_style": "grid",
+    "header_style": "classic",
+    "footer_style": "simple",
+    "modules": [
+      "recent-comments",
+      "social-links",
+      "about-widget",
+      "trending-articles",
+      "stats-widget",
+      "newsletter-signup"
+    ],
+    "site_title": "Pilates Core Training Central",
+    "articles_per_row": 1
+  }
+}
